@@ -1,9 +1,22 @@
+<div align="center">
+
+<img src="icon.ico" width="72" alt="">
+
 # muskz downloader
 
-yt-dlp tabanlı basit Windows masaüstü indirici. Linki yapıştır, **Analiz et**'e bas;
-uygulama videoyu inceler, hangi formatların olduğunu listeler ve ne indireceğini önerir.
+**Linki yapıştır, formatı seç, indir.**
+YouTube · Instagram · TikTok · X (Twitter) ve yt-dlp'nin desteklediği yüzlerce site.
 
-YouTube, Instagram, TikTok, X (Twitter) ve yt-dlp'nin desteklediği yüzlerce site.
+[**⬇ İndir (Windows .exe)**](https://github.com/mustafakemalz/muskz-downloader/releases/latest)
+
+<img src="assets/screenshot.png" width="720" alt="muskz downloader ekran görüntüsü">
+
+</div>
+
+---
+
+yt-dlp tabanlı basit bir Windows masaüstü indirici. **Analiz et**'e basınca uygulama
+videoyu inceler, hangi formatların olduğunu listeler ve ne indireceğini önerir.
 
 ## Kullanım
 
